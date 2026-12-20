@@ -1,0 +1,117 @@
+{
+  "data": [
+    {
+      "name": "Platinum Preppy",
+      "USD": 5,
+      "nibSizes": ["EF", "F", "M"],
+      "pros": [
+        "Very cheap hence good entry point"
+      ],
+      "cons": [
+        "Not as smooth as more expensive fountain pens"
+      ]
+    },
+    {
+      "name": "Pilot Kakuno",
+      "USD": 10,
+      "nibSizes": ["EF", "F", "M"],
+      "pros": [
+        "Very good for its price and feels like a more expensive one.",
+        "Transparent feed cover so you can see the feed and troubleshoot / clean accordingly.",
+        "Has a smily face on the nib"
+      ],
+      "cons": [
+        "I personally use this one I noticed dryness and hard starts occasionally.",
+        "Ink can get into hard to clean places in the pen",
+        "Pen not replaceable, if you break / damage the nib you'll need to buy a whole nother pen, or buy individual nibs from EBay or somewhere which may be rare."
+      ]
+    },
+    {
+      "name": "Noodler's Nib Creaper",
+      "USD": 20,
+      "nibSizes": ["Flex"],
+      "pros": [
+        "Very low price for a flex nib; flex nibs are quite special."
+      ],
+      "cons": [
+        "Reportedly has a very bad and strong smell from the resin."
+      ]
+    },
+    {
+      "name": "Lamy Safari",
+      "USD": 30,
+      "nibSizes": ["EF", "F", "M", "B", "LH", "1.1 Stub", "1.5 Stub", "1.9 Stub"],
+      "pros": [
+        "Such a good pen! Its nibs are really stiff and hard which can be a good thing depending on your preference.",
+        "Ergonomic triangle grip",
+        "Made of ABS plastic; durable",
+        "Nib can be replaced",
+        "Light"
+      ],
+      "cons": [
+        "The thinnest option, EF, is still pretty thick."
+      ]
+    },
+    {
+      "name": "TWSBI Eco",
+      "USD": 50,
+      "nibSizes": ["EF", "F", "M", "B", "1.1 Stub"],
+      "pros": [
+        "Massive piston-filled ink capacity.",
+        "Clear body shows ink level.",
+        "Inner cap seal prevents drying out.",
+        "Includes maintenance tools."
+      ],
+      "cons": [
+        "Plastic barrel and grip can crack over time.",
+        "Awkward when cap is posted.",
+        "Bottled ink only (no cartridges)."
+      ]
+    },
+    {
+      "name": "TWSBI Vac 700R Iris",
+      "USD": 100,
+      "nibSizes": ["EF", "F", "M", "B", "1.1 Stub"],
+      "pros": [
+        "Huge vacuum-filled ink capacity (over 2 ml).",
+        "Shut-off valve prevents leaks on airplanes.",
+        "Rainbow titanium coating.",
+        "Smooth steel nib."
+      ],
+      "cons": [
+        "Must unscrew the blind cap for long writing sessions.",
+        "Noticeable step-down between barrel and grip."
+      ]
+    },
+    {
+      "name": "Pilot Vanishing Point",
+      "USD": 200,
+      "nibSizes": ["EF", "F", "FM", "M", "B", "1.0 Stub"],
+      "pros": [
+        "Convenient one-handed retractable click mechanism.",
+        "Internal trapdoor seals nib to prevent hard starts.",
+        "Swappable nib."
+      ],
+      "cons": [
+        "Expensive",
+        "Very small ink capacity with the CON-40 converter.",
+        "Heavy (brass) body."
+      ]
+    },
+    {
+      "name": "Lamy 2000",
+      "USD": 250,
+      "nibSizes": ["EF", "F", "M", "OM", "B", "OB", "BB", "OBB"],
+      "pros": [
+        "Quick-pull snap cap (great for fast notes)",
+        "Piston filler with generous ink capacity."
+      ],
+      "cons": [
+        "Expensive",
+        "Narrow nib, can skip if you rotate the pen",
+        "Brushed stainless steel grip can feel slippery.",
+        "Tiny ink window is hard to read."
+      ]
+    }
+  ]
+}
