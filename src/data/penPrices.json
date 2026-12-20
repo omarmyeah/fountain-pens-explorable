@@ -3,6 +3,7 @@
     {
       "name": "Platinum Preppy",
       "USD": 5,
+      "imageName": "platinum-preppy",
       "nibSizes": ["EF", "F", "M"],
       "pros": [
         "Very cheap hence good entry point"
@@ -14,6 +15,7 @@
     {
       "name": "Pilot Kakuno",
       "USD": 10,
+      "imageName": "pilot-kakuno.jpg",
       "nibSizes": ["EF", "F", "M"],
       "pros": [
         "Very good for its price and feels like a more expensive one.",
@@ -29,6 +31,7 @@
     {
       "name": "Noodler's Nib Creaper",
       "USD": 20,
+      "imageName": "nib-creaper.jpg",
       "nibSizes": ["Flex"],
       "pros": [
         "Very low price for a flex nib; flex nibs are quite special."
@@ -40,6 +43,7 @@
     {
       "name": "Lamy Safari",
       "USD": 30,
+      "imageName": "lamy-safari.jpg",
       "nibSizes": ["EF", "F", "M", "B", "LH", "1.1 Stub", "1.5 Stub", "1.9 Stub"],
       "pros": [
         "Such a good pen! Its nibs are really stiff and hard which can be a good thing depending on your preference.",
@@ -55,6 +59,7 @@
     {
       "name": "TWSBI Eco",
       "USD": 50,
+      "imageName": "twsbi-eco.jpg",
       "nibSizes": ["EF", "F", "M", "B", "1.1 Stub"],
       "pros": [
         "Massive piston-filled ink capacity.",
@@ -71,6 +76,7 @@
     {
       "name": "TWSBI Vac 700R Iris",
       "USD": 100,
+      "imageName": "TWSBI-Vac700r-Iris.webp",
       "nibSizes": ["EF", "F", "M", "B", "1.1 Stub"],
       "pros": [
         "Huge vacuum-filled ink capacity (over 2 ml).",
@@ -85,6 +91,7 @@
     },
     {
       "name": "Pilot Vanishing Point",
+      "imageName": "vanishing-point.webp",
       "USD": 200,
       "nibSizes": ["EF", "F", "FM", "M", "B", "1.0 Stub"],
       "pros": [
@@ -101,6 +108,7 @@
     {
       "name": "Lamy 2000",
       "USD": 250,
+      "imageName": "lamy-2000.jpg",
       "nibSizes": ["EF", "F", "M", "OM", "B", "OB", "BB", "OBB"],
       "pros": [
         "Quick-pull snap cap (great for fast notes)",

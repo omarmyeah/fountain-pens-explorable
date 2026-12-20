@@ -54,12 +54,12 @@ function PenDisplay({data, sliderValue}: PenDisplayProps) {
                 </h1>
 
                 {/*render 2 headings 1 pro 1 con and for each render the points as <li> in a bullet point (ul) list*/}
-                {/*min-h-1/4 thats the one before the flex*/}
+                {/*min-h-1/4 that's the one before the flex*/}
                 {
                     prosCons.map((item) => (
-                        <div className="">
+                        <div className="flex flex-col flex-1">
                             <h1>{`${capitalize(item)}:`}</h1>
-                            <ul className="list-disc list-inside">
+                            <ul className="list-disc list-inside min-h-32">
                                 {
                                     currentPen[item].map((point: string, i: number) => (
                                         <li key={i}>{point}</li>
