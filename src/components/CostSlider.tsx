@@ -21,6 +21,10 @@ interface SliderProps {
     setSliderValue: React.Dispatch<React.SetStateAction<number>>;
 }
 
+const capitalize = (str: string): string => (
+    str.charAt(0).toUpperCase() + str.slice(1)
+);
+
 function PenDisplay({data, sliderValue}: PenDisplayProps) {
     const prosCons = [
         "pros",
@@ -32,16 +36,16 @@ function PenDisplay({data, sliderValue}: PenDisplayProps) {
     // flex flex-col items-center
     // <div className="flex flex-col gap-2"></div>
     return (
-        <div className="hover-3d cursor-pointer">
+        <div className="hover-3d cursor-pointer w-full">
             {/*the */}
-            <div className="flex flex-col gap-2 rounded-2xl p-4">
+            <div className="flex flex-col flex-1 gap-2 rounded-2xl p-4">
                 <h1 className="text-5xl">Price slider</h1>
                 <h1>Name: {currentPen.name}</h1>
-                <h1>Price: {currentPen.USD}</h1>
+                <h1>Price: {`$${currentPen.USD}`}</h1>
                 <h1>
                     Nib sizes:
-                    <div className="h-1/3">
-                        <ul className="list-disc list-inside flex flex-col flex-wrap gap-2">
+                    <div className="min-h-16">
+                        <ul className="list-disc list-inside flex flex-col flex-wrap gap-2 h-16">
                             {currentPen.nibSizes.map((size: string, i: number) => (
                                 <li key={i}>{size}</li>
                             ))}
@@ -50,10 +54,11 @@ function PenDisplay({data, sliderValue}: PenDisplayProps) {
                 </h1>
 
                 {/*render 2 headings 1 pro 1 con and for each render the points as <li> in a bullet point (ul) list*/}
+                {/*min-h-1/4 thats the one before the flex*/}
                 {
                     prosCons.map((item) => (
-                        <div>
-                            <h1>{`${item}:`}</h1>
+                        <div className="">
+                            <h1>{`${capitalize(item)}:`}</h1>
                             <ul className="list-disc list-inside">
                                 {
                                     currentPen[item].map((point: string, i: number) => (
@@ -85,7 +90,7 @@ function Slider({prices, sliderValue, setSliderValue}: SliderProps) {
             min={0}
             max={prices.length - 1}
             value={sliderValue}
-            className="range"
+            className="range w-full"
             step="1"
             onChange={e => {setSliderValue(Number(e.target.value))}}
         />
@@ -105,7 +110,7 @@ export default function CostSlider() {
     // max-w-xs
 
     return (
-        <div className="px-52">
+        <div className="w-1/2">
             <PenDisplay
                 data={data}
                 sliderValue={sliderValue}
