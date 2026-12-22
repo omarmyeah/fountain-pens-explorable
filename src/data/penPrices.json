@@ -3,14 +3,10 @@
     {
       "name": "Platinum Preppy",
       "USD": 5,
-      "imageName": "platinum-preppy",
+      "imageName": "platinum-preppy.jpg",
       "nibSizes": ["EF", "F", "M"],
-      "pros": [
-        "Very cheap hence good entry point"
-      ],
-      "cons": [
-        "Not as smooth as more expensive fountain pens"
-      ]
+      "pros": ["Very cheap hence good entry point"],
+      "cons": ["Not as smooth as more expensive fountain pens"]
     },
     {
       "name": "Pilot Kakuno",
@@ -33,12 +29,8 @@
       "USD": 20,
       "imageName": "nib-creaper.jpg",
       "nibSizes": ["Flex"],
-      "pros": [
-        "Very low price for a flex nib; flex nibs are quite special."
-      ],
-      "cons": [
-        "Reportedly has a very bad and strong smell from the resin."
-      ]
+      "pros": ["Very low price for a flex nib; flex nibs are quite special."],
+      "cons": ["Reportedly has a very bad and strong smell from the resin."]
     },
     {
       "name": "Lamy Safari",
@@ -52,9 +44,7 @@
         "Nib can be replaced",
         "Light"
       ],
-      "cons": [
-        "The thinnest option, EF, is still pretty thick."
-      ]
+      "cons": ["The thinnest option, EF, is still pretty thick."]
     },
     {
       "name": "TWSBI Eco",
