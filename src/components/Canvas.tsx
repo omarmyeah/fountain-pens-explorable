@@ -1,19 +1,19 @@
-import { useRef, useEffect, useState } from "react";
+import { useRef, useEffect, useState, type RefObject } from "react";
 import type { MouseEvent } from "react";
 
 interface CanvasProps {
   strokeStyle: string;
   lineWidthMm: number;
+  canvasRef: RefObject<HTMLCanvasElement | null>;
 }
 
-export default function Canvas({ strokeStyle, lineWidthMm }: CanvasProps) {
-  const canvasRef = useRef<HTMLCanvasElement | null>(null);
+export default function Canvas({ strokeStyle, lineWidthMm, canvasRef }: CanvasProps) {
   const ctxRef = useRef<CanvasRenderingContext2D | null>(null);
   const [mouseDown, setMouseDown] = useState<boolean>(false);
 
   useEffect(() => {
     // safety check if it's still null
-    if (!canvasRef.current) return;
+    if (!canvasRef || !canvasRef.current) return;
 
     ctxRef.current = canvasRef.current.getContext("2d");
   }, []);
