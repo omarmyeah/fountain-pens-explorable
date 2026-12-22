@@ -59,11 +59,11 @@ export default function Canvas({ strokeStyle, lineWidthMm, canvasRef }: CanvasPr
     ctx.lineTo(offsetX + 0.1, offsetY + 0.1);
   };
 
-  const handleMouseUp = (event: MouseEvent<HTMLCanvasElement>) => {
+  const handleMouseUp = () => {
     setMouseDown(false);
   };
 
-  const handleMouseLeave = (event: MouseEvent<HTMLCanvasElement>) => {
+  const handleMouseLeave = () => {
     setMouseDown(false);
   };
 
