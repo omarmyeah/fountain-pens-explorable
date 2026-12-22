@@ -4,6 +4,7 @@ import InfoCard from "./components/InfoCard.tsx";
 import PageContainer from "./components/PageContainer";
 import Quiz from "./components/Quiz.tsx";
 import WritingCanvas from "./components/WritingCanvas.tsx";
+import Anatomy from "./components/Anatomy.tsx";
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
         <CostSlider />
         <WritingCanvas />
         <Quiz />
+          <Anatomy />
       </PageContainer>
     </>
   );
