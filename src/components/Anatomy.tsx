@@ -71,7 +71,7 @@ export default function Anatomy() {
     <div className="">
       <div className="my-3 flex flex-col items-center">
         <h1 className="text-9xl text-center">Anatomy of a fountain pen!</h1>
-        <p>Hover over the purple dots for a brief explanation of each part.</p>
+        <p>Hover over the dots in the image for a brief explanation of each part.</p>
       </div>
       <div className="inline-block relative">
         <img

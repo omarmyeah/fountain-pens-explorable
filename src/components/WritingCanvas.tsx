@@ -17,7 +17,7 @@ export default function WritingCanvas() {
           <h1 className="text-3xl">Try a fountain pen yourself!</h1>
           <p className="text-wrap">
             This simulates what it's like to write with a fountain pen. Just select an ink and a nib
-            size and draw on the paper:
+            size and draw on the paper using your mouse:
           </p>
           <button
             onClick={() => {

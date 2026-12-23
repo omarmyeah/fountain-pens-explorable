@@ -28,7 +28,7 @@ export default function Quiz() {
 
   return (
     <div className="flex flex-col justify-center items-center">
-      <h1 className="text-9xl">Name the ink!</h1>
+      <h1 className="text-9xl">Name the Fountain pen ink!</h1>
       {
         <div
           className={`w-3/4 h-[50vh] my-4 border-white border`}
