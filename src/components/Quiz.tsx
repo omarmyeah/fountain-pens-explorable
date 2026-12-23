@@ -31,7 +31,7 @@ export default function Quiz() {
       <h1 className="text-9xl">Name the ink!</h1>
       {
         <div
-          className={`w-3/4 h-[50vh] my-4`}
+          className={`w-3/4 h-[50vh] my-4 border-white border`}
           style={{ backgroundColor: data[questionNumber].strokeStyle }}
         ></div>
       }
@@ -54,7 +54,7 @@ export default function Quiz() {
       <h1>Score: {score}</h1>
       <h1 className="my-3">{message}</h1>
       <button
-        className="btn btn-primary"
+        className="btn btn-primary btn-outline"
         onClick={() => {
           if (data[currentAnswer].name === data[questionNumber].name) {
             setScore((prev: number) => prev + 1);

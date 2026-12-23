@@ -37,15 +37,29 @@ export default function WritingSettings({
     <div>
       <DropDown name="Ink ▼">
         {inkColorsData.map((item, i: number) => (
-          <li key={i} onClick={() => setColor(item.strokeStyle)}>
-            <button>{item.name}</button>
+          <li key={i}>
+            <button
+              onClick={(e) => {
+                setColor(item.strokeStyle);
+                e.currentTarget.blur();
+              }}
+            >
+              {item.name}
+            </button>
           </li>
         ))}
       </DropDown>
       <DropDown name="Nib size ▼">
         {nibSizesData.map((item, i: number) => (
-          <li key={i} onClick={() => setNibSize(item.lineWidth)}>
-            <button>{item.name}</button>
+          <li key={i}>
+            <button
+              onClick={(e) => {
+                setNibSize(item.lineWidth);
+                e.currentTarget.blur();
+              }}
+            >
+              {item.name}
+            </button>
           </li>
         ))}
       </DropDown>

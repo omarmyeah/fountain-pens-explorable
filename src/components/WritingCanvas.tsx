@@ -26,7 +26,7 @@ export default function WritingCanvas() {
               if (!context) return;
               context.clearRect(0, 0, canvasRef.current.width, canvasRef.current.height);
             }}
-            className="p-2 bg-info rounded-xl"
+            className="btn btn-primary btn-outline my-3"
           >
             Clear
           </button>

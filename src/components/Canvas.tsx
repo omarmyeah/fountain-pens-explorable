@@ -16,7 +16,7 @@ export default function Canvas({ strokeStyle, lineWidthMm, canvasRef }: CanvasPr
     if (!canvasRef || !canvasRef.current) return;
 
     ctxRef.current = canvasRef.current.getContext("2d");
-  }, []);
+  }, [canvasRef]);
 
   const mmToPx = (mm: number): number => (mm * 96) / 25.4;
 
