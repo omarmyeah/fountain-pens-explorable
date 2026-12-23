@@ -1,6 +1,14 @@
 # 🖋️ Fountain pens explorable
 
-My website for the *Hack Club 2026 Explorables challenge*, about fountain pens, a special kind of pen that's now rare but used to be the norm for English handwriting in the past.
+My website for the **Hack Club 2026 Explorables challenge**, about fountain pens, a special kind of pen that's now rare but used to be the norm for English handwriting in the past.
+
+## 📚 Table of Contents
+- [Installation](#-installation)
+- [Stack and Tools](#-stack-and-tools)
+- [Usage and Details](#-usage-and-details)
+- [Limitations](#-limitations)
+- [Contributing](#-contributing)
+- [License](#-license)
 
 ## ⬇️ Installation
 ```zsh
@@ -9,31 +17,30 @@ git clone https://github.com/omarmyeah/fountain-pens-explorable.git
 
 # 2. Install dependencies using pnpm (https://pnpm.io/)
 pnpm install
-pnpm dev
 
 # 3. Start the dev server
 pnpm dev
 ```
-
-## 👾 Stack
+## 📡 Stack and Tools
+### 👾 Stack
 Plain React.js
 
-### ⚛ Why react?
+#### ⚛️ Why react?
 
 - A frontend framework I'm fairly comfortable working with
 - I'm not familiar with other frontend frameworks like Vue.js, SolidJS or Svelte
 - Built-in state management (`useState()`) which was used heavily in this project
 
-### ❓Why not use React with Astro or Next.js?
+#### ❓Why not use React with Astro or Next.js?
 SSR isn't a priority. There's also no backend logic in this website, so I don't need a fullstack meta-framework; plain react SPA is fine.
 
-## ⚒️ Tools
+### ⚒️ Tools
 - Package manager: pnpm; Because to save memory by not re-downloading packages compared to npm.
 - Build tool: Vite; Because it's a modern standard and convenient build tool for react
-- CSS: Tailwind CSS; because the class-based low level utility modules are convenient.
+- CSS: Tailwind CSS; because the class-based low level utility modules are more convenient for me than CSS or CSS Modules.
 - UI Library: DaisyUI; because it's convenient, fast setup unlike Shadcn/ui with some config required.
 
-## 💻 Usage and explanation
+## 💻 Usage and Details
 The website has 5 sections, each section is vertically below the previous:
 ### 1. Hero
 An animated night-sky with moving stars background featuring an intro heading 'Explore the world of fountain pens' and a picture of the Lamy Safari fountain pen overlaid. A gradient going from black at 100% opacity to 0% opacity (transparent), starting at the bottom of this section going up is present, giving a fade effect of the night sky background into the main content below.
@@ -67,7 +74,7 @@ Consists of dropdowns to set the nib size (Thickness) and ink (Colour) of the wr
 Click this button to clear the canvas of all writing and drawing.
 
 ### 5. Name the ink quiz
-Consists of a box filled with a specific ink colour from the ink colour menu of the `try a fountain pen yourself simulation above`. Below that is a dropdown to select an answer of which ink it is, with a score counter and submit button. The score increments by 1 for each incorrect answer and stays as is for incorrect answers, the user is also notified if their latest answer is correct or incorrect.
+Consists of a box filled with a specific ink colour from the ink colour menu of the try a **fountain pen yourself simulation** above. Below that is a dropdown to select an answer of which ink it is, with a score counter and submit button. The score increments by 1 for each incorrect answer and stays as is for incorrect answers, the user is also notified if their latest answer is correct or incorrect.
 
 State with React's `useState` was heavily used here.
 
@@ -79,3 +86,17 @@ Achieved using `relative` and `absolute` CSS positioning.
 ### 7. Thank you note
 A heading with a brief 'Thank you'. This is the end of the website and nothing is vertically below it.
 
+## 📝 Limitations
+- No explanation or activities of paper quality effect on fountain pen writing (Ghosting, bleeding and fading of ink)
+- The quiz is a bit clunky 
+- The star animation isn't a clean loop. At the end of an iteration it suddenly clips to start position.
+- At small screen sizes the dots on the fountain pen anatomy picture can shift positions and be slightly off the components in the image.
+- The `try a fountain pen yourself` drawing area isn't lined paper. 
+- The `try a fountain pen yourself` settings doesn't **show** your current settings. 
+- The `try a fountain pen yourself` drawing area doesn't accurately reflect some fountain pen specific effects like sheen, shading and shimmer inks, as well as speed-based shading (Faster strokes in real life lead to more faint lines), as well as a tiny segment of darker ink at the end of a stroke.
+
+## 🤝 Contributing
+Pull requests are welcome
+
+## 📄 License
+[MIT](https://choosealicense.com/licenses/mit/)
