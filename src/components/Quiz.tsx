@@ -54,7 +54,7 @@ export default function Quiz() {
       <h1>Score: {score}</h1>
       <h1 className="my-3">{message}</h1>
       <button
-        className="bg-info p-3 rounded-xl"
+        className="btn btn-primary"
         onClick={() => {
           if (data[currentAnswer].name === data[questionNumber].name) {
             setScore((prev: number) => prev + 1);
