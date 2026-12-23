@@ -9,7 +9,7 @@ export default function Hero() {
         className="absolute z-2 bottom-0 right-0"
       />
       <div id="stars"></div>
-      <h1 className="text-base-content text-9xl ml-10 z-3">Explore the world of fountain pens.</h1>
+      <h1 className="text-base-content md:text-9xl ml-10 z-3 sm:text-xl">Explore the world of fountain pens.</h1>
     </div>
   );
 }

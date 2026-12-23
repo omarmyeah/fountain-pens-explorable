@@ -111,7 +111,7 @@ export default function CostSlider() {
   // max-w-xs
 
   return (
-    <div className="w-1/2">
+    <div className="w-[80%]">
       <PenDisplay data={data} sliderValue={sliderValue} />
       <Slider prices={prices} setSliderValue={setSliderValue} sliderValue={sliderValue} />
       <div className="flex justify-between px-2.5 mt-2 text-xs">
