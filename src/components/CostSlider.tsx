@@ -34,9 +34,9 @@ function PenDisplay({ data, sliderValue }: PenDisplayProps) {
   // flex flex-col items-center
   // <div className="flex flex-col gap-2"></div>
   return (
-    <div className="hover-3d cursor-pointer w-full">
+    <div className="hover-3d cursor-pointer w-full py-3">
       {/*the */}
-      <div className="flex flex-col gap-2 rounded-2xl p-4">
+      <div className="flex flex-col gap-2 rounded-2xl p-4 border">
         <div className="flex flex-row justify-between">
           <div>
             <h1 className="text-5xl">Price slider</h1>

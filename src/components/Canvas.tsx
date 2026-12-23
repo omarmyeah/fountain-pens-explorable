@@ -29,8 +29,6 @@ export default function Canvas({ strokeStyle, lineWidthMm, canvasRef }: CanvasPr
     const ctx = ctxRef.current;
     if (!ctx) return;
 
-    console.log("Mouse was down");
-
     const { offsetX, offsetY } = event.nativeEvent;
 
     ctx.lineTo(offsetX, offsetY);
@@ -54,7 +52,7 @@ export default function Canvas({ strokeStyle, lineWidthMm, canvasRef }: CanvasPr
     ctx.strokeStyle = strokeStyle;
     ctx.lineWidth = mmToPx(lineWidthMm);
 
-    // start-point adn end-point same coords to basically draw a pixel
+    // start-point adn end-point same coords to basically draw a small dot
     ctx.moveTo(offsetX, offsetY);
     ctx.lineTo(offsetX + 0.1, offsetY + 0.1);
   };
