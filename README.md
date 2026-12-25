@@ -2,6 +2,8 @@
 
 My website for the **Hack Club 2026 Explorables challenge**, about fountain pens, a special kind of pen that's now rare but used to be the norm for English handwriting in the past.
 
+Currently live on [fountain-pens-explorable.netlify.app](fountain-pens-explorable.netlify.app)
+
 ## 📚 Table of Contents
 - [Installation](#-installation)
 - [Stack and Tools](#-stack-and-tools)
